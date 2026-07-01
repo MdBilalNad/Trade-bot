@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Simplified Trading Bot — Binance USDT-M Futures Testnet
 
 A small, structured Python CLI that places MARKET, LIMIT, and STOP_MARKET
@@ -145,3 +146,6 @@ Sample log excerpt (MARKET order):
 Full example log entries for MARKET, LIMIT, and STOP_MARKET orders — plus
 an API rejection and a network-failure example — are already in
 `logs/trading_bot.log` in this repo.
+=======
+# Trade-bot
+>>>>>>> 053fab959e6e56f5450dcb8afc6439a50695342e
